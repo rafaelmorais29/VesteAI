@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@vesteai/shared/*": ["packages/shared/src/*"],
+      "@vesteai/web/*": ["apps/web/src/*"],
+      "@vesteai/api/*": ["apps/api/src/*"],
+      "@vesteai/worker/*": ["apps/worker/src/*"]
+    }
+  },
+  "exclude": ["node_modules", "dist", "build", ".next", "__pycache__"]
+}

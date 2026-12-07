@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="VesteAI">
+  <rect width="64" height="64" rx="14" fill="#6d28a8" />
+  <path d="M18 18h9l5 16 5-16h9L35 46h-6L18 18z" fill="#fdfbf7" />
+  <circle cx="46" cy="46" r="5" fill="#e9d5ff" />
+</svg>

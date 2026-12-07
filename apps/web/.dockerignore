@@ -1,0 +1,6 @@
+.env*
+.next/
+.swc/
+node_modules/
+coverage/
+*.tsbuildinfo

@@ -1,0 +1,20 @@
+{
+  "name": "VesteAI — Guarda-Roupa Inteligente",
+  "short_name": "VesteAI",
+  "description": "Guarda-roupa digital, avatar 3D e provador virtual com recomendações de estilo.",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdfbf7",
+  "theme_color": "#6d28a8",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

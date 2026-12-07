@@ -1,0 +1,36 @@
+# Supabase Configuration for VesteAI
+# This file documents the required Supabase setup
+
+# Database
+# Run the migrations in supabase/migrations/ to create all tables
+# Enable Row Level Security (RLS) on all tables
+
+# Auth
+# Enable email/password authentication
+# Configure email templates for confirmation, recovery, etc.
+# Set up redirect URLs for OAuth if needed
+
+# Storage
+# Create buckets:
+# - garments: for garment photos (private)
+# - garment-assets: for 3D models (private)
+# - avatars: for avatar images (public)
+# - outfits: for outfit previews (private)
+
+# RLS Policies (example for garments table)
+# CREATE POLICY "Users can only access their own garments" ON garments
+#   FOR ALL USING (auth.uid() = user_id);
+
+# Realtime
+# Enable realtime for tables that need live updates:
+# - garments
+# - outfits
+# - shelves
+# - generation_jobs
+
+# Edge Functions (optional)
+# Deploy functions for:
+# - Image processing (background removal, thumbnails)
+# - 3D model generation callbacks
+# - AI recommendation processing
+# - Webhook handlers for external services

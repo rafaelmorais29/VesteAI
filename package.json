@@ -1,0 +1,30 @@
+{
+  "name": "vesteai",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev:web": "cd apps/web && npm run dev",
+    "dev:api": "cd apps/api && uvicorn src.main:app --reload --host 0.0.0.0 --port 8000",
+    "build:web": "cd apps/web && npm run build",
+    "build": "npm run build:web",
+    "lint": "npm --prefix apps/web run lint",
+    "typecheck": "npm --prefix apps/web run typecheck",
+    "test": "npm run test:web && npm run test:api",
+    "test:web": "npm --prefix apps/web test -- --runInBand",
+    "test:api": "cd apps/api && python -m pytest",
+    "db:migrate": "cd apps/api && alembic upgrade head",
+    "db:reset": "cd apps/api && alembic downgrade base && alembic upgrade head"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "packageManager": "npm@10.8.2"
+}
